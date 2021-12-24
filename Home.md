@@ -1,5 +1,2 @@
 # Willkommen
-
-***
-
-Welcome to the mytest wiki!
+Willkommen auf der Test-Umgebung von Stefan.
